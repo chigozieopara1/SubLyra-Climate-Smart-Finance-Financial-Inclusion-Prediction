@@ -1,5 +1,6 @@
 # 🌱 SubLyra: Green Credit & Financial Inclusion Prediction
 A machine learning underwriting prototype for **SubLyra** (B2B Climate-Smart Finance Engine).
+https://sublyra-climate-smart-finance-financial-inclusion-prediction-g.streamlit.app/
 
 ---
 
@@ -74,7 +75,7 @@ Ensure `app.py` and `SubLyra_model.joblib` are in the same directory, then run:
 ```bash
 python -m streamlit run app.py
 ```
-Open **`http://localhost:8501`** in your browser to test live applicant profiles.
+Open **`[https://sublyra-climate-smart-finance-financial-inclusion-prediction-g.streamlit.app/]`** in your browser to test live applicant profiles.
 
 ---
 
